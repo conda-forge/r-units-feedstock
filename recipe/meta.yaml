@@ -1,18 +1,18 @@
-{% set version = "1.0-1" %}
+{% set version = "1.1-0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-units
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/units_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/units/units_{{ version }}.tar.gz
-  sha256: 09ec534a9d4ab7f171809cad1788074452f9b30620d5f54d959d799f5952fbf3
+  sha256: 1a4c18d3d86233b1174f73a8ec2b78bb5a8471d18d7a5572a2c94aadab2fd0fd
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
